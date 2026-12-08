@@ -2,7 +2,7 @@
 const bookingForm = document.getElementById('booking-form');
 const formStatus = document.getElementById('form-status');
 
-if (bookingForm) {
+if (false) {
   bookingForm.addEventListener('submit', function (e) {
     e.preventDefault();
 
